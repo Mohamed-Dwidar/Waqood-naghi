@@ -1,0 +1,1 @@
+<?php return '{"apiVersion":"1","swaggerVersion":"1.1","basePath":"http:\\/\\/www.naghi.com","produces":["application\\/json"],"consumes":["application\\/json","multipart\\/form-data"],"apis":[{"path":"\\/resources\\/naghi.{format}","description":""}]}';
